@@ -8,6 +8,5 @@ public class Euclides {
         return a;
     }
     public static void main(String[] args) {
-        System.out.println("MCD(48,18) = " + mcd(48, 18));
-    }
+        System.out.println("Resultado en RAMA-B: " + mcd(48, 18));    }
 }
